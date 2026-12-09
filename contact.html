@@ -69,6 +69,7 @@
             <option>Training & Capacity Building</option>
             <option>Laboratory Data Systems & Dashboard Design</option>
             <option>Technical Assistance</option>
+            <option value="Sentinel: demo, set-up or training">Sentinel: demo, set-up or training</option>
             <option>Other</option>
           </select>
 
@@ -154,5 +155,13 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
 <script src="assets/js/main.js?v=3" defer></script>
+<script>
+  (function () {
+    if (new URLSearchParams(location.search).get('topic') === 'sentinel') {
+      var sel = document.getElementById('projectType');
+      if (sel) sel.value = 'Sentinel: demo, set-up or training';
+    }
+  })();
+</script>
 </body>
 </html>
